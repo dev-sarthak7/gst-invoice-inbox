@@ -1,0 +1,5853 @@
+{
+  "clients": [
+    {
+      "name": "Orange City Traders",
+      "stateCode": "27",
+      "gstin": "27AOGCL6887Z1Z2"
+    },
+    {
+      "name": "Lakeview Hardware",
+      "stateCode": "23",
+      "gstin": "23QSBCF7849N1ZP"
+    },
+    {
+      "name": "Deccan Office Mart",
+      "stateCode": "29",
+      "gstin": "29LAWCM8367U1ZE"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-001",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1000",
+      "invoiceDate": "2026-06-19",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 12,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 50400
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 13,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 240500
+        }
+      ],
+      "taxablePaise": 290900,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 49338,
+      "roundOffPaise": -38,
+      "totalPaise": 340200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-002",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1001",
+      "invoiceDate": "2026-08-21",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 20,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 900000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 1,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 21000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 6,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 234000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 16,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 67200
+        }
+      ],
+      "taxablePaise": 1222200,
+      "cgstPaise": 107982,
+      "sgstPaise": 107982,
+      "igstPaise": 0,
+      "roundOffPaise": 36,
+      "totalPaise": 1438200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-003",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "VID/26-27/1002",
+      "invoiceDate": "2026-08-18",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        }
+      ],
+      "taxablePaise": 945000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 170100,
+      "roundOffPaise": 0,
+      "totalPaise": 1115100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-004",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1003",
+      "invoiceDate": "2026-08-21",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 7,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 147000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 13,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 273000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 5,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 120000
+        }
+      ],
+      "taxablePaise": 540000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 90000,
+      "roundOffPaise": 0,
+      "totalPaise": 630000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-005",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1004",
+      "invoiceDate": "2026-04-25",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 18,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 810000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 16,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 720000
+        }
+      ],
+      "taxablePaise": 1530000,
+      "cgstPaise": 137700,
+      "sgstPaise": 137700,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 1805400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-006",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1005",
+      "invoiceDate": "2026-04-01",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 7,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 29400
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 14,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 294000
+        }
+      ],
+      "taxablePaise": 323400,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 56448,
+      "roundOffPaise": -48,
+      "totalPaise": 379800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-007",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1006",
+      "invoiceDate": "2026-10-02",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 7,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 168000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 19,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 351500
+        }
+      ],
+      "taxablePaise": 519500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 83430,
+      "roundOffPaise": -30,
+      "totalPaise": 602900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-008",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1007",
+      "invoiceDate": "2026-09-06",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 11,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 46200
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 14,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 58800
+        }
+      ],
+      "taxablePaise": 105000,
+      "cgstPaise": 6300,
+      "sgstPaise": 6300,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 117600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-009",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SHR/26-27/1008",
+      "invoiceDate": "2026-08-25",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 8,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 360000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 4,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 180000
+        }
+      ],
+      "taxablePaise": 540000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 97200,
+      "roundOffPaise": 0,
+      "totalPaise": 637200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-010",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "NAR/26-27/1009",
+      "invoiceDate": "2026-07-01",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 19,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 351500
+        }
+      ],
+      "taxablePaise": 351500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 63270,
+      "roundOffPaise": 30,
+      "totalPaise": 414800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-011",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1010",
+      "invoiceDate": "2026-06-05",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 9,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 189000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 9,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 351000
+        }
+      ],
+      "taxablePaise": 540000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 97200,
+      "roundOffPaise": 0,
+      "totalPaise": 637200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-012",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1011",
+      "invoiceDate": "2026-08-06",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 6,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 111000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 7,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 168000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 14,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 259000
+        }
+      ],
+      "taxablePaise": 538000,
+      "cgstPaise": 43380,
+      "sgstPaise": 43380,
+      "igstPaise": 0,
+      "roundOffPaise": 40,
+      "totalPaise": 624800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-013",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "NAR/26-27/1012",
+      "invoiceDate": "2026-10-13",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 15,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 675000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 8,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 33600
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 14,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 546000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 7,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 129500
+        }
+      ],
+      "taxablePaise": 1384100,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 247122,
+      "roundOffPaise": -22,
+      "totalPaise": 1631200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-014",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "VID/26-27/1013",
+      "invoiceDate": "2026-07-25",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 4,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 96000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 18,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 378000
+        }
+      ],
+      "taxablePaise": 474000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 79560,
+      "roundOffPaise": 40,
+      "totalPaise": 553600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-015",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1014",
+      "invoiceDate": "2026-05-22",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 18,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 432000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 7,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 147000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 2,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 90000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 18,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 75600
+        }
+      ],
+      "taxablePaise": 744600,
+      "cgstPaise": 51786,
+      "sgstPaise": 51786,
+      "igstPaise": 0,
+      "roundOffPaise": 28,
+      "totalPaise": 848200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-016",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SHR/26-27/1015",
+      "invoiceDate": "2026-08-18",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 19,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 456000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 5,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 120000
+        }
+      ],
+      "taxablePaise": 576000,
+      "cgstPaise": 34560,
+      "sgstPaise": 34560,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 645100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-017",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1016",
+      "invoiceDate": "2026-11-14",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 3,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 72000
+        }
+      ],
+      "taxablePaise": 72000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 8640,
+      "roundOffPaise": -40,
+      "totalPaise": 80600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-018",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "MAL/26-27/1017",
+      "invoiceDate": "2026-09-21",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 5,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 120000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 6,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 234000
+        }
+      ],
+      "taxablePaise": 354000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 56520,
+      "roundOffPaise": -20,
+      "totalPaise": 410500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-019",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1018",
+      "invoiceDate": "2026-11-06",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 11,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 429000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 18,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 810000
+        }
+      ],
+      "taxablePaise": 1239000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 223020,
+      "roundOffPaise": -20,
+      "totalPaise": 1462000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-020",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1019",
+      "invoiceDate": "2026-10-20",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 9,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 189000
+        }
+      ],
+      "taxablePaise": 189000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 34020,
+      "roundOffPaise": -20,
+      "totalPaise": 223000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-021",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "NAR/26-27/1020",
+      "invoiceDate": "2026-06-05",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 12,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 468000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 11,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 46200
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 14,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 294000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 17,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 663000
+        }
+      ],
+      "taxablePaise": 1471200,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 262044,
+      "roundOffPaise": -44,
+      "totalPaise": 1733200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-022",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAH/26-27/1021",
+      "invoiceDate": "2026-04-29",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 6,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 111000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 2,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 78000
+        }
+      ],
+      "taxablePaise": 189000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 34020,
+      "roundOffPaise": -20,
+      "totalPaise": 223000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-023",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "VID/26-27/1022",
+      "invoiceDate": "2026-11-02",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 11,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 495000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 16,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 336000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 15,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 63000
+        }
+      ],
+      "taxablePaise": 894000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 157140,
+      "roundOffPaise": -40,
+      "totalPaise": 1051100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-024",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAH/26-27/1023",
+      "invoiceDate": "2026-04-14",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 6,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 126000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 3,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 12600
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 8,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 312000
+        }
+      ],
+      "taxablePaise": 450600,
+      "cgstPaise": 40176,
+      "sgstPaise": 40176,
+      "igstPaise": 0,
+      "roundOffPaise": 48,
+      "totalPaise": 531000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-025",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAH/26-27/1024",
+      "invoiceDate": "2026-09-27",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 10,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 185000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 8,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 33600
+        }
+      ],
+      "taxablePaise": 218600,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 37332,
+      "roundOffPaise": -32,
+      "totalPaise": 255900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-026",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SAH/26-27/1025",
+      "invoiceDate": "2026-09-20",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 16,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 336000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 9,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 189000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 12,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 222000
+        }
+      ],
+      "taxablePaise": 747000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 134460,
+      "roundOffPaise": 40,
+      "totalPaise": 881500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-027",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1026",
+      "invoiceDate": "2026-12-03",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 12,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 222000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 20,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 900000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 2,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 8400
+        }
+      ],
+      "taxablePaise": 1130400,
+      "cgstPaise": 101484,
+      "sgstPaise": 101484,
+      "igstPaise": 0,
+      "roundOffPaise": 32,
+      "totalPaise": 1333400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-028",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1027",
+      "invoiceDate": "2026-04-04",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 11,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 203500
+        }
+      ],
+      "taxablePaise": 203500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 36630,
+      "roundOffPaise": -30,
+      "totalPaise": 240100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-029",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1028",
+      "invoiceDate": "2026-09-12",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 4,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 180000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 10,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 240000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 10,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 390000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 1,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 4200
+        }
+      ],
+      "taxablePaise": 814200,
+      "cgstPaise": 65952,
+      "sgstPaise": 65952,
+      "igstPaise": 0,
+      "roundOffPaise": -4,
+      "totalPaise": 946100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-030",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1029",
+      "invoiceDate": "2026-05-16",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 1,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 39000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 19,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 855000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 8,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 168000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 3,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 117000
+        }
+      ],
+      "taxablePaise": 1179000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 212220,
+      "roundOffPaise": -20,
+      "totalPaise": 1391200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-031",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1030",
+      "invoiceDate": "2026-05-10",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 6,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 270000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 20,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 780000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 8,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 312000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 16,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 296000
+        }
+      ],
+      "taxablePaise": 1658000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 298440,
+      "roundOffPaise": -40,
+      "totalPaise": 1956400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-032",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1031",
+      "invoiceDate": "2026-11-07",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 14,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 294000
+        }
+      ],
+      "taxablePaise": 294000,
+      "cgstPaise": 26460,
+      "sgstPaise": 26460,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 346900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-033",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1032",
+      "invoiceDate": "2026-04-27",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 8,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 33600
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 19,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 456000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 11,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 264000
+        }
+      ],
+      "taxablePaise": 753600,
+      "cgstPaise": 45216,
+      "sgstPaise": 45216,
+      "igstPaise": 0,
+      "roundOffPaise": -32,
+      "totalPaise": 844000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-034",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1033",
+      "invoiceDate": "2026-11-28",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 10,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 42000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 19,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 456000
+        }
+      ],
+      "taxablePaise": 498000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 59760,
+      "roundOffPaise": 40,
+      "totalPaise": 557800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-035",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1034",
+      "invoiceDate": "2026-11-09",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 2,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 78000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 6,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 25200
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 13,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 312000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 4,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 16800
+        }
+      ],
+      "taxablePaise": 432000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 56520,
+      "roundOffPaise": -20,
+      "totalPaise": 488500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-036",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1035",
+      "invoiceDate": "2026-10-16",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 10,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 390000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        }
+      ],
+      "taxablePaise": 1020000,
+      "cgstPaise": 91800,
+      "sgstPaise": 91800,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 1203600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-037",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1036",
+      "invoiceDate": "2026-12-04",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 12,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 468000
+        }
+      ],
+      "taxablePaise": 468000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 84240,
+      "roundOffPaise": -40,
+      "totalPaise": 552200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-038",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1037",
+      "invoiceDate": "2026-09-05",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 10,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 240000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 9,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 405000
+        }
+      ],
+      "taxablePaise": 645000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 101700,
+      "roundOffPaise": 0,
+      "totalPaise": 746700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-039",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "MAL/26-27/1038",
+      "invoiceDate": "2026-05-24",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 1,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 4200
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 12,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 222000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 16,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 296000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 6,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 25200
+        }
+      ],
+      "taxablePaise": 547400,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 96768,
+      "roundOffPaise": 32,
+      "totalPaise": 644200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-040",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SHR/26-27/1039",
+      "invoiceDate": "2026-04-15",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 3,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 55500
+        }
+      ],
+      "taxablePaise": 55500,
+      "cgstPaise": 4995,
+      "sgstPaise": 4995,
+      "igstPaise": 0,
+      "roundOffPaise": 10,
+      "totalPaise": 65500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-041",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1040",
+      "invoiceDate": "2026-04-08",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 6,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 25200
+        }
+      ],
+      "taxablePaise": 25200,
+      "cgstPaise": 1512,
+      "sgstPaise": 1512,
+      "igstPaise": 0,
+      "roundOffPaise": -24,
+      "totalPaise": 28200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-042",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1041",
+      "invoiceDate": "2026-04-21",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 13,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 54600
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 14,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 546000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 9,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 405000
+        }
+      ],
+      "taxablePaise": 1005600,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 177732,
+      "roundOffPaise": -32,
+      "totalPaise": 1183300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-043",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1042",
+      "invoiceDate": "2026-06-02",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 20,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 370000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 7,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 147000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 2,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 8400
+        }
+      ],
+      "taxablePaise": 525400,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 94068,
+      "roundOffPaise": 32,
+      "totalPaise": 619500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-044",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1043",
+      "invoiceDate": "2026-08-30",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 4,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 180000
+        }
+      ],
+      "taxablePaise": 180000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 32400,
+      "roundOffPaise": 0,
+      "totalPaise": 212400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-045",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAH/26-27/1044",
+      "invoiceDate": "2026-07-06",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 19,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 741000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 5,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 225000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 7,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 29400
+        }
+      ],
+      "taxablePaise": 995400,
+      "cgstPaise": 88704,
+      "sgstPaise": 88704,
+      "igstPaise": 0,
+      "roundOffPaise": -8,
+      "totalPaise": 1172800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-046",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "NAR/26-27/1045",
+      "invoiceDate": "2026-11-22",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 11,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 264000
+        }
+      ],
+      "taxablePaise": 264000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 31680,
+      "roundOffPaise": 20,
+      "totalPaise": 295700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-047",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1046",
+      "invoiceDate": "2026-10-02",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 9,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 166500
+        }
+      ],
+      "taxablePaise": 166500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 29970,
+      "roundOffPaise": 30,
+      "totalPaise": 196500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-048",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1047",
+      "invoiceDate": "2026-10-03",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 13,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 507000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 10,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 185000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 18,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 702000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 6,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 234000
+        }
+      ],
+      "taxablePaise": 1628000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 293040,
+      "roundOffPaise": -40,
+      "totalPaise": 1921000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-049",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "VID/26-27/1048",
+      "invoiceDate": "2026-10-17",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 6,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 111000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 12,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 252000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 13,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 54600
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 4,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 96000
+        }
+      ],
+      "taxablePaise": 513600,
+      "cgstPaise": 41706,
+      "sgstPaise": 41706,
+      "igstPaise": 0,
+      "roundOffPaise": -12,
+      "totalPaise": 597000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-050",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1049",
+      "invoiceDate": "2026-08-13",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 11,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 495000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 12,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 222000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 20,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 420000
+        }
+      ],
+      "taxablePaise": 1137000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 204660,
+      "roundOffPaise": 40,
+      "totalPaise": 1341700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-051",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAH/26-27/1050",
+      "invoiceDate": "2026-08-23",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 18,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 810000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 13,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 273000
+        }
+      ],
+      "taxablePaise": 1083000,
+      "cgstPaise": 97470,
+      "sgstPaise": 97470,
+      "igstPaise": 0,
+      "roundOffPaise": -40,
+      "totalPaise": 1277900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-052",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "NAR/26-27/1051",
+      "invoiceDate": "2026-12-02",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 15,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 585000
+        }
+      ],
+      "taxablePaise": 585000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 105300,
+      "roundOffPaise": 0,
+      "totalPaise": 690300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-053",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1052",
+      "invoiceDate": "2026-07-29",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 7,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 273000
+        }
+      ],
+      "taxablePaise": 588000,
+      "cgstPaise": 52920,
+      "sgstPaise": 52920,
+      "igstPaise": 0,
+      "roundOffPaise": -40,
+      "totalPaise": 693800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-054",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1053",
+      "invoiceDate": "2026-10-07",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 19,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 855000
+        }
+      ],
+      "taxablePaise": 855000,
+      "cgstPaise": 76950,
+      "sgstPaise": 76950,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 1008900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-055",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1054",
+      "invoiceDate": "2026-08-19",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 19,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 855000
+        }
+      ],
+      "taxablePaise": 855000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 153900,
+      "roundOffPaise": 0,
+      "totalPaise": 1008900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-056",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1055",
+      "invoiceDate": "2026-10-22",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 17,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 765000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 18,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 432000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 12,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 288000
+        }
+      ],
+      "taxablePaise": 1485000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 224100,
+      "roundOffPaise": 0,
+      "totalPaise": 1709100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-057",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1056",
+      "invoiceDate": "2026-07-06",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 14,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 336000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 4,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 84000
+        }
+      ],
+      "taxablePaise": 420000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 55440,
+      "roundOffPaise": -40,
+      "totalPaise": 475400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-058",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1057",
+      "invoiceDate": "2026-11-16",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 16,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 384000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 4,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 16800
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        }
+      ],
+      "taxablePaise": 1030800,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 161496,
+      "roundOffPaise": 4,
+      "totalPaise": 1192300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-059",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1058",
+      "invoiceDate": "2026-10-27",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 20,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 780000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 4,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 156000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 10,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 210000
+        }
+      ],
+      "taxablePaise": 1146000,
+      "cgstPaise": 103140,
+      "sgstPaise": 103140,
+      "igstPaise": 0,
+      "roundOffPaise": 20,
+      "totalPaise": 1352300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-060",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1059",
+      "invoiceDate": "2026-11-19",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 20,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 370000
+        }
+      ],
+      "taxablePaise": 370000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 66600,
+      "roundOffPaise": 0,
+      "totalPaise": 436600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-061",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1060",
+      "invoiceDate": "2026-05-15",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 12,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 252000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 7,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 168000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 8,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 192000
+        }
+      ],
+      "taxablePaise": 612000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 88560,
+      "roundOffPaise": 40,
+      "totalPaise": 700600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-062",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1061",
+      "invoiceDate": "2026-07-06",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 20,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 370000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 3,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 72000
+        }
+      ],
+      "taxablePaise": 442000,
+      "cgstPaise": 37620,
+      "sgstPaise": 37620,
+      "igstPaise": 0,
+      "roundOffPaise": -40,
+      "totalPaise": 517200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-063",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SHR/26-27/1062",
+      "invoiceDate": "2026-04-07",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 9,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 351000
+        }
+      ],
+      "taxablePaise": 351000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 63180,
+      "roundOffPaise": 20,
+      "totalPaise": 414200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-064",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1063",
+      "invoiceDate": "2026-08-08",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 5,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 195000
+        }
+      ],
+      "taxablePaise": 195000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 35100,
+      "roundOffPaise": 0,
+      "totalPaise": 230100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-065",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1064",
+      "invoiceDate": "2026-08-18",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 20,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 780000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 12,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 468000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 5,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 195000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 15,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 277500
+        }
+      ],
+      "taxablePaise": 1720500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 309690,
+      "roundOffPaise": 10,
+      "totalPaise": 2030200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-066",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "VID/26-27/1065",
+      "invoiceDate": "2026-08-22",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 7,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 129500
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 9,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 37800
+        }
+      ],
+      "taxablePaise": 167300,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 27846,
+      "roundOffPaise": -46,
+      "totalPaise": 195100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-067",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1066",
+      "invoiceDate": "2026-06-08",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 20,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 900000
+        }
+      ],
+      "taxablePaise": 900000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 162000,
+      "roundOffPaise": 0,
+      "totalPaise": 1062000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-068",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SAH/26-27/1067",
+      "invoiceDate": "2026-10-09",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        }
+      ],
+      "taxablePaise": 315000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 56700,
+      "roundOffPaise": 0,
+      "totalPaise": 371700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-069",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "NAR/26-27/1068",
+      "invoiceDate": "2026-05-13",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 9,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 405000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 10,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 185000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 19,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 741000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 5,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 225000
+        }
+      ],
+      "taxablePaise": 1556000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 280080,
+      "roundOffPaise": 20,
+      "totalPaise": 1836100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-070",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1069",
+      "invoiceDate": "2026-08-11",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 6,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 144000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 3,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 63000
+        }
+      ],
+      "taxablePaise": 207000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 28620,
+      "roundOffPaise": -20,
+      "totalPaise": 235600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-071",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1070",
+      "invoiceDate": "2026-09-14",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 10,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 240000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 3,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 12600
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 17,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 408000
+        }
+      ],
+      "taxablePaise": 660600,
+      "cgstPaise": 39636,
+      "sgstPaise": 39636,
+      "igstPaise": 0,
+      "roundOffPaise": 28,
+      "totalPaise": 739900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-072",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAH/26-27/1071",
+      "invoiceDate": "2026-08-27",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 16,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 720000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 4,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 84000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 13,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 312000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 5,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 225000
+        }
+      ],
+      "taxablePaise": 1341000,
+      "cgstPaise": 111330,
+      "sgstPaise": 111330,
+      "igstPaise": 0,
+      "roundOffPaise": 40,
+      "totalPaise": 1563700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-073",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SHR/26-27/1072",
+      "invoiceDate": "2026-10-31",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 16,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 624000
+        }
+      ],
+      "taxablePaise": 624000,
+      "cgstPaise": 56160,
+      "sgstPaise": 56160,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 736300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-074",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SAB/26-27/1073",
+      "invoiceDate": "2026-05-24",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 16,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 384000
+        }
+      ],
+      "taxablePaise": 384000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 46080,
+      "roundOffPaise": 20,
+      "totalPaise": 430100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-075",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SHR/26-27/1074",
+      "invoiceDate": "2026-09-07",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 16,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 624000
+        }
+      ],
+      "taxablePaise": 624000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 112320,
+      "roundOffPaise": -20,
+      "totalPaise": 736300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-076",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAH/26-27/1075",
+      "invoiceDate": "2026-09-13",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 20,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 370000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 17,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 357000
+        }
+      ],
+      "taxablePaise": 727000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 130860,
+      "roundOffPaise": 40,
+      "totalPaise": 857900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-077",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1076",
+      "invoiceDate": "2026-04-18",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 8,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 360000
+        }
+      ],
+      "taxablePaise": 360000,
+      "cgstPaise": 32400,
+      "sgstPaise": 32400,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 424800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-078",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1077",
+      "invoiceDate": "2026-07-24",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 17,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 408000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 7,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 168000
+        }
+      ],
+      "taxablePaise": 576000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 69120,
+      "roundOffPaise": -20,
+      "totalPaise": 645100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-079",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1078",
+      "invoiceDate": "2026-05-05",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 13,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 507000
+        }
+      ],
+      "taxablePaise": 507000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 91260,
+      "roundOffPaise": 40,
+      "totalPaise": 598300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-080",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "CAU/26-27/1079",
+      "invoiceDate": "2026-05-08",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 18,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 702000
+        }
+      ],
+      "taxablePaise": 702000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 126360,
+      "roundOffPaise": 40,
+      "totalPaise": 828400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-081",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "VID/26-27/1080",
+      "invoiceDate": "2026-04-12",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 16,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 720000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 20,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 370000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 10,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 240000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 11,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 46200
+        }
+      ],
+      "taxablePaise": 1376200,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 230544,
+      "roundOffPaise": -44,
+      "totalPaise": 1606700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-082",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1081",
+      "invoiceDate": "2026-11-22",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 1,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 18500
+        }
+      ],
+      "taxablePaise": 18500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 3330,
+      "roundOffPaise": -30,
+      "totalPaise": 21800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-083",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1082",
+      "invoiceDate": "2026-08-27",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 3,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 117000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 16,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 720000
+        }
+      ],
+      "taxablePaise": 1152000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 207360,
+      "roundOffPaise": 40,
+      "totalPaise": 1359400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-084",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "VID/26-27/1083",
+      "invoiceDate": "2026-07-24",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 14,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 259000
+        }
+      ],
+      "taxablePaise": 889000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 160020,
+      "roundOffPaise": -20,
+      "totalPaise": 1049000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-085",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1084",
+      "invoiceDate": "2026-09-14",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 16,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 384000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 3,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 63000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 13,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 585000
+        }
+      ],
+      "taxablePaise": 1032000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 162720,
+      "roundOffPaise": -20,
+      "totalPaise": 1194700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-086",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1085",
+      "invoiceDate": "2026-10-12",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 10,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 390000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 7,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 168000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 4,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 156000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 8,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 168000
+        }
+      ],
+      "taxablePaise": 882000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 148680,
+      "roundOffPaise": 20,
+      "totalPaise": 1030700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-087",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAH/26-27/1086",
+      "invoiceDate": "2026-07-21",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 9,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 405000
+        }
+      ],
+      "taxablePaise": 405000,
+      "cgstPaise": 36450,
+      "sgstPaise": 36450,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 477900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-088",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1087",
+      "invoiceDate": "2026-07-14",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 2,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 8400
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 7,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 29400
+        }
+      ],
+      "taxablePaise": 37800,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 4536,
+      "roundOffPaise": -36,
+      "totalPaise": 42300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-089",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SAB/26-27/1088",
+      "invoiceDate": "2026-04-21",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 19,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 456000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 10,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 185000
+        }
+      ],
+      "taxablePaise": 641000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 88020,
+      "roundOffPaise": -20,
+      "totalPaise": 729000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-090",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1089",
+      "invoiceDate": "2026-05-11",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 6,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 144000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 3,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 55500
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 14,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 336000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 8,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 168000
+        }
+      ],
+      "taxablePaise": 703500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 97830,
+      "roundOffPaise": -30,
+      "totalPaise": 801300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-091",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SHR/26-27/1090",
+      "invoiceDate": "2026-08-08",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 16,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 336000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 13,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 585000
+        }
+      ],
+      "taxablePaise": 921000,
+      "cgstPaise": 82890,
+      "sgstPaise": 82890,
+      "igstPaise": 0,
+      "roundOffPaise": 20,
+      "totalPaise": 1086800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-092",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1091",
+      "invoiceDate": "2026-11-21",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 8,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 168000
+        }
+      ],
+      "taxablePaise": 168000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 30240,
+      "roundOffPaise": -40,
+      "totalPaise": 198200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-093",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "NAR/26-27/1092",
+      "invoiceDate": "2026-11-27",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 4,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 156000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 13,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 312000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 19,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 399000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 4,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 74000
+        }
+      ],
+      "taxablePaise": 941000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 150660,
+      "roundOffPaise": 40,
+      "totalPaise": 1091700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-094",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "VID/26-27/1093",
+      "invoiceDate": "2026-07-26",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 17,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 408000
+        }
+      ],
+      "taxablePaise": 408000,
+      "cgstPaise": 24480,
+      "sgstPaise": 24480,
+      "igstPaise": 0,
+      "roundOffPaise": 40,
+      "totalPaise": 457000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-095",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1094",
+      "invoiceDate": "2026-05-16",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 12,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 468000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 9,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 216000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 9,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 405000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 8,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 33600
+        }
+      ],
+      "taxablePaise": 1122600,
+      "cgstPaise": 93546,
+      "sgstPaise": 93546,
+      "igstPaise": 0,
+      "roundOffPaise": 8,
+      "totalPaise": 1309700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-096",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1095",
+      "invoiceDate": "2026-09-08",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 1,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 4200
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 17,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 314500
+        }
+      ],
+      "taxablePaise": 318700,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 57114,
+      "roundOffPaise": -14,
+      "totalPaise": 375800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-097",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1096",
+      "invoiceDate": "2026-06-21",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 3,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 55500
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 19,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 79800
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 18,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 702000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 20,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 780000
+        }
+      ],
+      "taxablePaise": 1617300,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 286326,
+      "roundOffPaise": -26,
+      "totalPaise": 1903600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-098",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1097",
+      "invoiceDate": "2026-05-27",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 20,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 84000
+        }
+      ],
+      "taxablePaise": 84000,
+      "cgstPaise": 5040,
+      "sgstPaise": 5040,
+      "igstPaise": 0,
+      "roundOffPaise": 20,
+      "totalPaise": 94100,
+      "plantedError": null
+    },
+    {
+      "id": "INV-099",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1098",
+      "invoiceDate": "2026-05-17",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 10,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 450000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 10,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 210000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 4,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 16800
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 7,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 29400
+        }
+      ],
+      "taxablePaise": 706200,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 124344,
+      "roundOffPaise": -44,
+      "totalPaise": 830500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-100",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1099",
+      "invoiceDate": "2026-04-06",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 14,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 259000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 9,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 216000
+        }
+      ],
+      "taxablePaise": 475000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 72540,
+      "roundOffPaise": -40,
+      "totalPaise": 547500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-101",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1100",
+      "invoiceDate": "2026-08-28",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 9,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 166500
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 14,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 546000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 19,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 399000
+        }
+      ],
+      "taxablePaise": 1111500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 200070,
+      "roundOffPaise": 30,
+      "totalPaise": 1311600,
+      "plantedError": null
+    },
+    {
+      "id": "INV-102",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "NAR/26-27/1101",
+      "invoiceDate": "2026-09-29",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 11,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 495000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 2,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 78000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        }
+      ],
+      "taxablePaise": 888000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 159840,
+      "roundOffPaise": -40,
+      "totalPaise": 1047800,
+      "plantedError": null
+    },
+    {
+      "id": "INV-103",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SHR/26-27/1102",
+      "invoiceDate": "2026-06-09",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 13,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 585000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 5,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 225000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 1,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 45000
+        }
+      ],
+      "taxablePaise": 855000,
+      "cgstPaise": 76950,
+      "sgstPaise": 76950,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 1008900,
+      "plantedError": null
+    },
+    {
+      "id": "INV-104",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1103",
+      "invoiceDate": "2026-07-12",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 20,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 900000
+        }
+      ],
+      "taxablePaise": 900000,
+      "cgstPaise": 81000,
+      "sgstPaise": 81000,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 1062000,
+      "plantedError": null
+    },
+    {
+      "id": "INV-105",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "MAL/26-27/1104",
+      "invoiceDate": "2026-04-26",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 7,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 129500
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 9,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 351000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 8,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 312000
+        }
+      ],
+      "taxablePaise": 792500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 142650,
+      "roundOffPaise": 50,
+      "totalPaise": 935200,
+      "plantedError": null
+    },
+    {
+      "id": "INV-106",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "VID/26-27/1105",
+      "invoiceDate": "2026-08-23",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 20,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 480000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 5,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 225000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 11,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 429000
+        }
+      ],
+      "taxablePaise": 1134000,
+      "cgstPaise": 87660,
+      "sgstPaise": 87660,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 1309300,
+      "plantedError": null
+    },
+    {
+      "id": "INV-107",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "VID/26-27/1106",
+      "invoiceDate": "2026-05-19",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 11,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 46200
+        }
+      ],
+      "taxablePaise": 46200,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 5544,
+      "roundOffPaise": -44,
+      "totalPaise": 51700,
+      "plantedError": null
+    },
+    {
+      "id": "INV-108",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "VID/26-27/1107",
+      "invoiceDate": "2026-09-29",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 3,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 117000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 19,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 741000
+        }
+      ],
+      "taxablePaise": 858000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 154440,
+      "roundOffPaise": -40,
+      "totalPaise": 1012400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-109",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAH/26-27/1108",
+      "invoiceDate": "2026-06-26",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 1,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 24000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 4,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 96000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 9,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 37800
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 19,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 456000
+        }
+      ],
+      "taxablePaise": 613800,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 73656,
+      "roundOffPaise": 44,
+      "totalPaise": 687500,
+      "plantedError": null
+    },
+    {
+      "id": "INV-110",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "CAU/26-27/1109",
+      "invoiceDate": "2026-05-08",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 20,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 370000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 18,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 432000
+        }
+      ],
+      "taxablePaise": 802000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 118440,
+      "roundOffPaise": -40,
+      "totalPaise": 920400,
+      "plantedError": null
+    },
+    {
+      "id": "INV-111",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZA",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1110",
+      "invoiceDate": "2026-06-27",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 17,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 314500
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 7,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 147000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 4,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 74000
+        }
+      ],
+      "taxablePaise": 535500,
+      "cgstPaise": 48195,
+      "sgstPaise": 48195,
+      "igstPaise": 0,
+      "roundOffPaise": 10,
+      "totalPaise": 631900,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-112",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZA",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1111",
+      "invoiceDate": "2026-06-28",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 4,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 96000
+        }
+      ],
+      "taxablePaise": 96000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 11520,
+      "roundOffPaise": -20,
+      "totalPaise": 107500,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-113",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1ZA",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1112",
+      "invoiceDate": "2026-09-26",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 15,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 63000
+        }
+      ],
+      "taxablePaise": 63000,
+      "cgstPaise": 3780,
+      "sgstPaise": 3780,
+      "igstPaise": 0,
+      "roundOffPaise": 40,
+      "totalPaise": 70600,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-114",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZA",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAH/26-27/1113",
+      "invoiceDate": "2026-07-08",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 5,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 21000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 9,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 166500
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 19,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 351500
+        }
+      ],
+      "taxablePaise": 539000,
+      "cgstPaise": 47880,
+      "sgstPaise": 47880,
+      "igstPaise": 0,
+      "roundOffPaise": 40,
+      "totalPaise": 634800,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-115",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZA",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1114",
+      "invoiceDate": "2026-04-09",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 2,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 90000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 15,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 675000
+        }
+      ],
+      "taxablePaise": 765000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 137700,
+      "roundOffPaise": 0,
+      "totalPaise": 902700,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-116",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1ZA",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1115",
+      "invoiceDate": "2026-09-06",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 1,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 24000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 18,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 378000
+        }
+      ],
+      "taxablePaise": 402000,
+      "cgstPaise": 35460,
+      "sgstPaise": 35460,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 472900,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-117",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZA",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "MAL/26-27/1116",
+      "invoiceDate": "2026-06-11",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 4,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 84000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 12,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 468000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 11,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 46200
+        }
+      ],
+      "taxablePaise": 598200,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 104904,
+      "roundOffPaise": -4,
+      "totalPaise": 703100,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-118",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZA",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "CAU/26-27/1117",
+      "invoiceDate": "2026-05-07",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 18,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 702000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 20,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 84000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 19,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 456000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 17,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 71400
+        }
+      ],
+      "taxablePaise": 1313400,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 199728,
+      "roundOffPaise": -28,
+      "totalPaise": 1513100,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-119",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1ZA",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1118",
+      "invoiceDate": "2026-07-15",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 14,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 546000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 6,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 234000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 13,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 240500
+        }
+      ],
+      "taxablePaise": 1020500,
+      "cgstPaise": 91845,
+      "sgstPaise": 91845,
+      "igstPaise": 0,
+      "roundOffPaise": 10,
+      "totalPaise": 1204200,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-120",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZA",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "MAL/26-27/1119",
+      "invoiceDate": "2026-11-26",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 13,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 585000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 6,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 25200
+        }
+      ],
+      "taxablePaise": 1240200,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 221724,
+      "roundOffPaise": -24,
+      "totalPaise": 1461900,
+      "plantedError": "gstin_checksum"
+    },
+    {
+      "id": "INV-121",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "VID/26-27/1120",
+      "invoiceDate": "2026-04-24",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 18,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 75600
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 2,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 37000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 2,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 78000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 11,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 495000
+        }
+      ],
+      "taxablePaise": 685600,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 118872,
+      "roundOffPaise": 28,
+      "totalPaise": 804500,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-122",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Sahyadri Packaging",
+      "supplierGstin": "29KUNCQ9111I1ZJ",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SAH/26-27/1121",
+      "invoiceDate": "2026-09-01",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 14,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 294000
+        }
+      ],
+      "taxablePaise": 294000,
+      "cgstPaise": 26460,
+      "sgstPaise": 26460,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 346900,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-123",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Cauvery Tech Components",
+      "supplierGstin": "29EMRCL1088B1ZH",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "CAU/26-27/1122",
+      "invoiceDate": "2026-05-01",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 19,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 399000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 12,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 222000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        }
+      ],
+      "taxablePaise": 1251000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 225180,
+      "roundOffPaise": 20,
+      "totalPaise": 1476200,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-124",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1123",
+      "invoiceDate": "2026-09-28",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 3,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 63000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 10,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 240000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 17,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 408000
+        }
+      ],
+      "taxablePaise": 711000,
+      "cgstPaise": 44550,
+      "sgstPaise": 44550,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 800100,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-125",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "VID/26-27/1124",
+      "invoiceDate": "2026-05-31",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 4,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 74000
+        }
+      ],
+      "taxablePaise": 74000,
+      "cgstPaise": 6660,
+      "sgstPaise": 6660,
+      "igstPaise": 0,
+      "roundOffPaise": -20,
+      "totalPaise": 87300,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-126",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1125",
+      "invoiceDate": "2026-08-25",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 18,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 810000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 16,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 296000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 15,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 277500
+        }
+      ],
+      "taxablePaise": 1698500,
+      "cgstPaise": 152865,
+      "sgstPaise": 152865,
+      "igstPaise": 0,
+      "roundOffPaise": -30,
+      "totalPaise": 2004200,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-127",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1126",
+      "invoiceDate": "2026-09-03",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 5,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 225000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 1,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 21000
+        }
+      ],
+      "taxablePaise": 246000,
+      "cgstPaise": 22140,
+      "sgstPaise": 22140,
+      "igstPaise": 0,
+      "roundOffPaise": 20,
+      "totalPaise": 290300,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-128",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1127",
+      "invoiceDate": "2026-06-19",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 11,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 231000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 17,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 765000
+        }
+      ],
+      "taxablePaise": 996000,
+      "cgstPaise": 89640,
+      "sgstPaise": 89640,
+      "igstPaise": 0,
+      "roundOffPaise": 20,
+      "totalPaise": 1175300,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-129",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1128",
+      "invoiceDate": "2026-05-19",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 18,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 432000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 2,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 48000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 12,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 50400
+        }
+      ],
+      "taxablePaise": 530400,
+      "cgstPaise": 31824,
+      "sgstPaise": 31824,
+      "igstPaise": 0,
+      "roundOffPaise": -48,
+      "totalPaise": 594000,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-130",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "VID/26-27/1129",
+      "invoiceDate": "2026-09-05",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 13,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 54600
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 1,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 18500
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 3,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 55500
+        }
+      ],
+      "taxablePaise": 128600,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 19872,
+      "roundOffPaise": 28,
+      "totalPaise": 148500,
+      "plantedError": "tax_split"
+    },
+    {
+      "id": "INV-131",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1130",
+      "invoiceDate": "2026-06-13",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 3,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 12600
+        }
+      ],
+      "taxablePaise": 12600,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 1512,
+      "roundOffPaise": -12,
+      "totalPaise": 33500,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-132",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1131",
+      "invoiceDate": "2026-10-15",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 9,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 189000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 14,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 294000
+        }
+      ],
+      "taxablePaise": 483000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 86940,
+      "roundOffPaise": -40,
+      "totalPaise": 586800,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-133",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1132",
+      "invoiceDate": "2026-07-20",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 5,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 21000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 17,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 357000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 17,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 663000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 8,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 192000
+        }
+      ],
+      "taxablePaise": 1233000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 209160,
+      "roundOffPaise": 40,
+      "totalPaise": 1443900,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-134",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "MAL/26-27/1133",
+      "invoiceDate": "2026-11-15",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 16,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 720000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 5,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 92500
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 12,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 288000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 6,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 144000
+        }
+      ],
+      "taxablePaise": 1244500,
+      "cgstPaise": 99045,
+      "sgstPaise": 99045,
+      "igstPaise": 0,
+      "roundOffPaise": 10,
+      "totalPaise": 1452800,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-135",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1134",
+      "invoiceDate": "2026-05-01",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 9,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 405000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 10,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 185000
+        }
+      ],
+      "taxablePaise": 590000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 106200,
+      "roundOffPaise": 0,
+      "totalPaise": 715400,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-136",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1135",
+      "invoiceDate": "2026-04-02",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 17,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 357000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 11,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 264000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 5,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 120000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 11,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 264000
+        }
+      ],
+      "taxablePaise": 1005000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 142020,
+      "roundOffPaise": -20,
+      "totalPaise": 1155600,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-137",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "YAM/26-27/1136",
+      "invoiceDate": "2026-04-20",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 1,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 18500
+        }
+      ],
+      "taxablePaise": 18500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 3330,
+      "roundOffPaise": -30,
+      "totalPaise": 25100,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-138",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "YAM/26-27/1137",
+      "invoiceDate": "2026-05-24",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 13,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 240500
+        }
+      ],
+      "taxablePaise": 240500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 43290,
+      "roundOffPaise": 10,
+      "totalPaise": 317500,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-139",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SHR/26-27/1138",
+      "invoiceDate": "2026-11-17",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 12,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 468000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 13,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 240500
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 1,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 21000
+        }
+      ],
+      "taxablePaise": 729500,
+      "cgstPaise": 65655,
+      "sgstPaise": 65655,
+      "igstPaise": 0,
+      "roundOffPaise": -10,
+      "totalPaise": 901600,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-140",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "SHR/26-27/1139",
+      "invoiceDate": "2026-05-14",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 20,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 84000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 13,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 507000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 19,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 399000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 14,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 259000
+        }
+      ],
+      "taxablePaise": 1249000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 219780,
+      "roundOffPaise": 20,
+      "totalPaise": 1488700,
+      "plantedError": "wrong_total"
+    },
+    {
+      "id": "INV-141",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Malwa Paper House",
+      "supplierGstin": "23YWWCY6385E1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "MAL/26-27/1000",
+      "invoiceDate": "2026-06-19",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 12,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 50400
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 13,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 240500
+        }
+      ],
+      "taxablePaise": 290900,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 49338,
+      "roundOffPaise": -38,
+      "totalPaise": 340200,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-142",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1001",
+      "invoiceDate": "2026-08-21",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 20,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 900000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 1,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 21000
+        },
+        {
+          "description": "Cleaning liquid 5L",
+          "hsnCode": "3402",
+          "quantity": 6,
+          "unitPricePaise": 39000,
+          "taxRate": 18,
+          "taxablePaise": 234000
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 16,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 67200
+        }
+      ],
+      "taxablePaise": 1222200,
+      "cgstPaise": 107982,
+      "sgstPaise": 107982,
+      "igstPaise": 0,
+      "roundOffPaise": 36,
+      "totalPaise": 1438200,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-143",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Vidarbha Steel Supply",
+      "supplierGstin": "27WJXCA1787J1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "VID/26-27/1002",
+      "invoiceDate": "2026-08-18",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 14,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 630000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 15,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 315000
+        }
+      ],
+      "taxablePaise": 945000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 170100,
+      "roundOffPaise": 0,
+      "totalPaise": 1115100,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-144",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Yamuna Stationers",
+      "supplierGstin": "07GXICB2285F1Z9",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "YAM/26-27/1003",
+      "invoiceDate": "2026-08-21",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 7,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 147000
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 13,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 273000
+        },
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 5,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 120000
+        }
+      ],
+      "taxablePaise": 540000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 90000,
+      "roundOffPaise": 0,
+      "totalPaise": 630000,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-145",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1004",
+      "invoiceDate": "2026-04-25",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 18,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 810000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 16,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 720000
+        }
+      ],
+      "taxablePaise": 1530000,
+      "cgstPaise": 137700,
+      "sgstPaise": 137700,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 1805400,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-146",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SAB/26-27/1005",
+      "invoiceDate": "2026-04-01",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 7,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 29400
+        },
+        {
+          "description": "MS angle 40mm (metre)",
+          "hsnCode": "7216",
+          "quantity": 14,
+          "unitPricePaise": 21000,
+          "taxRate": 18,
+          "taxablePaise": 294000
+        }
+      ],
+      "taxablePaise": 323400,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 56448,
+      "roundOffPaise": -48,
+      "totalPaise": 379800,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-147",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Sabarmati Chemicals",
+      "supplierGstin": "24BFLCH2560R1ZR",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "SAB/26-27/1006",
+      "invoiceDate": "2026-10-02",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "A4 copier paper (ream)",
+          "hsnCode": "4802",
+          "quantity": 7,
+          "unitPricePaise": 24000,
+          "taxRate": 12,
+          "taxablePaise": 168000
+        },
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 19,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 351500
+        }
+      ],
+      "taxablePaise": 519500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 83430,
+      "roundOffPaise": -30,
+      "totalPaise": 602900,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-148",
+      "clientGstin": "23QSBCF7849N1ZP",
+      "buyerName": "Lakeview Hardware",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "23QSBCF7849N1ZP",
+      "invoiceNumber": "NAR/26-27/1007",
+      "invoiceDate": "2026-09-06",
+      "placeOfSupply": "23",
+      "lines": [
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 11,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 46200
+        },
+        {
+          "description": "Corrugated box, large",
+          "hsnCode": "4819",
+          "quantity": 14,
+          "unitPricePaise": 4200,
+          "taxRate": 12,
+          "taxablePaise": 58800
+        }
+      ],
+      "taxablePaise": 105000,
+      "cgstPaise": 6300,
+      "sgstPaise": 6300,
+      "igstPaise": 0,
+      "roundOffPaise": 0,
+      "totalPaise": 117600,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-149",
+      "clientGstin": "29LAWCM8367U1ZE",
+      "buyerName": "Deccan Office Mart",
+      "supplierName": "Shree Ganesh Distributors",
+      "supplierGstin": "27NPMCX8010L1ZM",
+      "buyerGstin": "29LAWCM8367U1ZE",
+      "invoiceNumber": "SHR/26-27/1008",
+      "invoiceDate": "2026-08-25",
+      "placeOfSupply": "29",
+      "lines": [
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 8,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 360000
+        },
+        {
+          "description": "USB keyboard",
+          "hsnCode": "8471",
+          "quantity": 4,
+          "unitPricePaise": 45000,
+          "taxRate": 18,
+          "taxablePaise": 180000
+        }
+      ],
+      "taxablePaise": 540000,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 97200,
+      "roundOffPaise": 0,
+      "totalPaise": 637200,
+      "plantedError": "duplicate"
+    },
+    {
+      "id": "INV-150",
+      "clientGstin": "27AOGCL6887Z1Z2",
+      "buyerName": "Orange City Traders",
+      "supplierName": "Narmada Electricals",
+      "supplierGstin": "23IKYCQ6472E1Z5",
+      "buyerGstin": "27AOGCL6887Z1Z2",
+      "invoiceNumber": "NAR/26-27/1009",
+      "invoiceDate": "2026-07-01",
+      "placeOfSupply": "27",
+      "lines": [
+        {
+          "description": "LED tube light 20W",
+          "hsnCode": "9405",
+          "quantity": 19,
+          "unitPricePaise": 18500,
+          "taxRate": 18,
+          "taxablePaise": 351500
+        }
+      ],
+      "taxablePaise": 351500,
+      "cgstPaise": 0,
+      "sgstPaise": 0,
+      "igstPaise": 63270,
+      "roundOffPaise": 30,
+      "totalPaise": 414800,
+      "plantedError": "duplicate"
+    }
+  ]
+}
