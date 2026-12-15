@@ -2,6 +2,7 @@ import express from 'express';
 import multer from 'multer';
 import { db } from './db.js';
 import { documentsRouter } from './routes/documents.js';
+import { extractionRouter } from './routes/extraction.js';
 import { seedSampleClients } from './seed.js';
 
 const app = express();
@@ -19,6 +20,7 @@ app.get('/api/clients', (req, res) => {
 });
 
 app.use('/api', documentsRouter);
+app.use('/api', extractionRouter);
 
 app.use((error, req, res, next) => {
   if (error instanceof multer.MulterError) {

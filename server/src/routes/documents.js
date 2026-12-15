@@ -3,19 +3,14 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { Router } from 'express';
 import multer from 'multer';
-import { extractText, getDocumentProxy } from 'unpdf';
 import { db } from '../db.js';
+import { readPdfText } from '../extraction/pdfText.js';
 
 const uploadDir = fileURLToPath(new URL('../../storage/uploads/', import.meta.url));
 mkdirSync(uploadDir, { recursive: true });
 
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 10 * 1024 * 1024 } });
 
-async function readPdfText(buffer) {
-  const pdf = await getDocumentProxy(new Uint8Array(buffer));
-  const { text } = await extractText(pdf, { mergePages: true });
-  return text;
-}
 
 export const documentsRouter = Router();
 
