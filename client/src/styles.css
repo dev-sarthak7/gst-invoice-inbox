@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1d2430; }
+.app { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 16px; }
+h1 { margin: 0; font-size: 1.4rem; margin-right: auto; }
+h2 { font-size: 1rem; margin: 0 0 12px; }
+header label { display: flex; align-items: center; gap: 8px; }
+select, button { font: inherit; padding: 8px 12px; border-radius: 6px; border: 1px solid #c5cad3; background: #fff; }
+header > button { background: #1f5fd1; border-color: #1f5fd1; color: #fff; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+main { display: grid; grid-template-columns: 320px 1fr; gap: 16px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+section { background: #fff; border: 1px solid #dde1e8; border-radius: 8px; padding: 16px; min-width: 0; }
+.empty { color: #5c6675; }
+/* One line per file that could not be read. */
+.error { white-space: pre-line; background: #fdecec; color: #8a1c1c; border: 1px solid #f3b5b5; border-radius: 6px; padding: 10px 12px; }
+.documents { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.documents button { width: 100%; text-align: left; display: grid; gap: 2px; cursor: pointer; }
+.documents button.selected { border-color: #1f5fd1; background: #eef3fd; }
+.documents span { font-size: 0.85rem; color: #5c6675; }
+.status { font-weight: 600; }
+.status.failed { color: #b3261e; }
+.status.extracted { color: #1d6b3a; }
+.status.needs_review { color: #8a5a00; }
+.checks { border-radius: 6px; padding: 10px 12px; margin-bottom: 16px; border: 1px solid; }
+.checks p { margin: 0; }
+.checks ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.checks.passed { background: #eaf6ee; border-color: #b5dcc2; color: #1d6b3a; }
+.checks.failed { background: #fff6e0; border-color: #ecd08a; color: #5c4300; }
+.checks .source { margin-top: 8px; font-size: 0.85rem; color: #5c6675; }
+dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 0 0 20px; }
+dt { font-size: 0.8rem; color: #5c6675; }
+dd { margin: 2px 0 0; font-weight: 600; word-break: break-all; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e6e9ee; }

@@ -1,11 +1,11 @@
-import { readFileSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { Router } from 'express';
-import { db } from '../db.js';
+import { db, uploadDir } from '../db.js';
+import { readDocumentText } from '../extraction/documentText.js';
 import { extractFields } from '../extraction/fields.js';
-import { readPdfText } from '../extraction/pdfText.js';
 import { saveInvoice } from '../extraction/save.js';
-
-const uploadDir = new URL('../../storage/uploads/', import.meta.url);
+import { validateDocument } from '../validation/run.js';
 
 export const extractionRouter = Router();
 
@@ -13,22 +13,43 @@ extractionRouter.post('/documents/:id/extract', async (req, res) => {
   const document = db.prepare('SELECT * FROM documents WHERE id = ?').get(req.params.id);
   if (!document) return res.status(404).json({ error: 'Document not found.' });
   // Later statuses may hold human edits, which extraction must not overwrite.
-  if (!['uploaded', 'failed', 'extracted'].includes(document.status)) {
-    return res.status(409).json({ error: 'This document has already been reviewed.' });
+  if (!['uploaded', 'failed', 'extracted', 'needs_review'].includes(document.status)) {
+    return res.status(409).json({ error: 'This document has already been approved.' });
   }
   if (!process.env.GEMINI_API_KEY) {
     return res.status(503).json({ error: 'Set GEMINI_API_KEY in server/.env and restart.' });
   }
 
-  try {
-    const text = await readPdfText(readFileSync(new URL(document.stored_path, uploadDir)));
-    const fields = await extractFields(text);
-    saveInvoice(document, fields);
-    res.json({ documentId: document.id, fields });
-  } catch (error) {
-    console.error(`Extraction failed for document ${document.id}:`, error.message);
-    const message = 'Could not extract the fields. Check the server log and try again.';
+  const fail = (status, message, error) => {
+    console.error(`Extraction failed for document ${document.id}: ${error.message}`);
     db.prepare("UPDATE documents SET status = 'failed', error_message = ? WHERE id = ?").run(message, document.id);
-    res.status(502).json({ error: message });
+    res.status(status).json({ error: message });
+  };
+
+  let read;
+  try {
+    const file = await readFile(join(uploadDir, document.stored_path));
+    read = await readDocumentText(file, document.mime_type);
+  } catch (error) {
+    return fail(422, 'Could not read this document. Upload a clearer scan or the original PDF.', error);
   }
+  if (!read.text) {
+    return fail(422, 'No text was found in this document. Upload a clearer scan or the original PDF.', new Error('empty text'));
+  }
+
+  let fields;
+  try {
+    fields = await extractFields(read.text, read.source);
+  } catch (error) {
+    // 429 and 503 from the model service mean it is rate limited or overloaded, even after retries.
+    const busy = error.status === 429 || error.status === 503;
+    const message = busy
+      ? 'The AI service is busy and did not answer. Wait a minute and extract this document again.'
+      : 'Could not extract the fields. Check the server log and try again.';
+    return fail(busy ? 503 : 502, message, error);
+  }
+
+  saveInvoice(document, fields, read);
+  const checks = validateDocument(document.id);
+  res.json({ documentId: document.id, status: checks.length > 0 ? 'needs_review' : 'extracted', fields, checks });
 });

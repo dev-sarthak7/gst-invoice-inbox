@@ -14,7 +14,11 @@ function financialYearId(clientId, isoDate) {
     .get(clientId, label).id;
 }
 
-export const saveInvoice = db.transaction((document, fields) => {
+/**
+ * Stores freshly extracted fields for a document, replacing any earlier extraction,
+ * and records how the document's text was read.
+ */
+export const saveInvoice = db.transaction((document, fields, { source, ocrConfidence }) => {
   db.prepare('DELETE FROM invoices WHERE document_id = ?').run(document.id);
 
   const { lastInsertRowid: invoiceId } = db
@@ -57,5 +61,8 @@ export const saveInvoice = db.transaction((document, fields) => {
     );
   }
 
-  db.prepare("UPDATE documents SET status = 'extracted', error_message = NULL WHERE id = ?").run(document.id);
+  db.prepare(
+    `UPDATE documents SET status = 'extracted', error_message = NULL, text_source = ?, ocr_confidence = ?
+     WHERE id = ?`,
+  ).run(source, ocrConfidence, document.id);
 });
