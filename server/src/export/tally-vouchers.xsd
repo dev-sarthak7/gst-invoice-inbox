@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The shape of the Tally voucher import files this product writes.
+  Tally publishes no official schema; this one describes the subset of its
+  XML import format used for purchase vouchers, so an export can be checked
+  before it is imported:  xmllint -noout -schema tally-vouchers.xsd export.xml
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:simpleType name="YesNo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Yes"/>
+      <xs:enumeration value="No"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="TallyDate">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{8}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="Amount">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="-?[0-9]+\.[0-9]{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="Name">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="ENVELOPE">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="HEADER">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TALLYREQUEST" type="xs:string" fixed="Import Data"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="BODY">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="IMPORTDATA">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="REQUESTDESC">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="REPORTNAME" type="xs:string" fixed="Vouchers"/>
+                          <xs:element name="STATICVARIABLES">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="SVCURRENTCOMPANY" type="Name"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="REQUESTDATA">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="TALLYMESSAGE" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="VOUCHER" type="Voucher"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="Voucher">
+    <xs:sequence>
+      <xs:element name="DATE" type="TallyDate"/>
+      <xs:element name="VOUCHERTYPENAME" type="xs:string" fixed="Purchase"/>
+      <xs:element name="REFERENCE" type="Name"/>
+      <xs:element name="REFERENCEDATE" type="TallyDate"/>
+      <xs:element name="PARTYLEDGERNAME" type="Name"/>
+      <xs:element name="PARTYGSTIN" type="xs:string"/>
+      <xs:element name="PLACEOFSUPPLY" type="xs:string"/>
+      <xs:element name="NARRATION" type="xs:string"/>
+      <!-- The supplier's credit and at least the purchase debit. -->
+      <xs:element name="ALLLEDGERENTRIES.LIST" minOccurs="2" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="LEDGERNAME" type="Name"/>
+            <xs:element name="ISDEEMEDPOSITIVE" type="YesNo"/>
+            <xs:element name="ISPARTYLEDGER" type="YesNo"/>
+            <xs:element name="AMOUNT" type="Amount"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="VCHTYPE" type="xs:string" fixed="Purchase" use="required"/>
+    <xs:attribute name="ACTION" type="xs:string" fixed="Create" use="required"/>
+    <xs:attribute name="OBJVIEW" type="xs:string" use="required"/>
+  </xs:complexType>
+</xs:schema>

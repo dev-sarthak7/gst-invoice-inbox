@@ -1,18 +1,7 @@
 import { db } from '../db.js';
+import { financialYearId } from '../invoices.js';
 
 const toPaise = (rupees) => (rupees === null ? null : Math.round(rupees * 100));
-
-// The Indian financial year runs from April to March, for example 2026-27.
-function financialYearId(clientId, isoDate) {
-  if (!isoDate) return null;
-  const [year, month] = isoDate.split('-').map(Number);
-  const start = month >= 4 ? year : year - 1;
-  const label = `${start}-${String((start + 1) % 100).padStart(2, '0')}`;
-  db.prepare('INSERT OR IGNORE INTO financial_years (client_id, label) VALUES (?, ?)').run(clientId, label);
-  return db
-    .prepare('SELECT id FROM financial_years WHERE client_id = ? AND label = ?')
-    .get(clientId, label).id;
-}
 
 /**
  * Stores freshly extracted fields for a document, replacing any earlier extraction,

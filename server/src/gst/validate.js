@@ -10,10 +10,15 @@ const MAX_ROUND_OFF_PAISE = 50;
 // Below this OCR confidence, misread characters are likely even when every rule passes.
 const MIN_OCR_CONFIDENCE = 75;
 
+// Failed checks a reviewer cannot overrule: without these values the ledger entry
+// cannot be built or would not balance.
+export const BLOCKING_RULES = ['missing_field', 'invoice_total'];
+
 const rupees = (paise) =>
   `₹${(paise / 100).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 const REQUIRED_FIELDS = [
+  ['supplierName', 'Supplier name'],
   ['supplierGstin', 'Supplier GSTIN'],
   ['buyerGstin', 'Buyer GSTIN'],
   ['invoiceNumber', 'Invoice number'],

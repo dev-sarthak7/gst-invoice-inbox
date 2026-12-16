@@ -1,4 +1,17 @@
 import { db } from './db.js';
+import { BLOCKING_RULES } from './gst/validate.js';
+
+/** Finds or creates the client's financial year for a date. The year runs April to March, for example 2026-27. */
+export function financialYearId(clientId, isoDate) {
+  if (!isoDate) return null;
+  const [year, month] = isoDate.split('-').map(Number);
+  const start = month >= 4 ? year : year - 1;
+  const label = `${start}-${String((start + 1) % 100).padStart(2, '0')}`;
+  db.prepare('INSERT OR IGNORE INTO financial_years (client_id, label) VALUES (?, ?)').run(clientId, label);
+  return db
+    .prepare('SELECT id FROM financial_years WHERE client_id = ? AND label = ?')
+    .get(clientId, label).id;
+}
 
 /** The invoice extracted from a document, with its lines and failed checks, or null. */
 export function getInvoiceByDocument(documentId) {
@@ -27,7 +40,9 @@ export function getInvoiceByDocument(documentId) {
     .prepare(
       'SELECT rule_code AS ruleCode, field, message FROM validation_results WHERE invoice_id = ? ORDER BY id',
     )
-    .all(invoice.id);
+    .all(invoice.id)
+    // A blocking check must be corrected; the others a reviewer may accept after comparing.
+    .map((check) => ({ ...check, blocking: BLOCKING_RULES.includes(check.ruleCode) }));
 
   return { invoice, lines, checks };
 }

@@ -12,9 +12,9 @@ export const extractionRouter = Router();
 extractionRouter.post('/documents/:id/extract', async (req, res) => {
   const document = db.prepare('SELECT * FROM documents WHERE id = ?').get(req.params.id);
   if (!document) return res.status(404).json({ error: 'Document not found.' });
-  // Later statuses may hold human edits, which extraction must not overwrite.
-  if (!['uploaded', 'failed', 'extracted', 'needs_review'].includes(document.status)) {
-    return res.status(409).json({ error: 'This document has already been approved.' });
+  // Once fields exist a reviewer may have corrected them, and extracting again would discard that.
+  if (!['uploaded', 'failed'].includes(document.status)) {
+    return res.status(409).json({ error: 'The fields of this document have already been extracted.' });
   }
   if (!process.env.GEMINI_API_KEY) {
     return res.status(503).json({ error: 'Set GEMINI_API_KEY in server/.env and restart.' });

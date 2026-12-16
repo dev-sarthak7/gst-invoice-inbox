@@ -8,7 +8,7 @@ inboxRouter.get('/clients/:clientId/documents', (req, res) => {
   const rows = db
     .prepare(
       `SELECT d.id, d.original_name AS name, d.status, d.error_message AS error,
-              d.uploaded_at AS uploadedAt, i.invoice_number AS invoiceNumber,
+              d.uploaded_at AS uploadedAt, i.invoice_number AS invoiceNumber, i.invoice_date AS invoiceDate,
               i.supplier_name AS supplier, i.total_paise AS totalPaise,
               (SELECT count(*) FROM validation_results v WHERE v.invoice_id = i.id) AS failedChecks
        FROM documents d LEFT JOIN invoices i ON i.document_id = d.id
@@ -22,7 +22,7 @@ inboxRouter.get('/documents/:id', (req, res) => {
   const document = db
     .prepare(
       `SELECT id, client_id AS clientId, original_name AS name, status, error_message AS error,
-              text_source AS textSource, ocr_confidence AS ocrConfidence
+              mime_type AS mimeType, text_source AS textSource, ocr_confidence AS ocrConfidence
        FROM documents WHERE id = ?`,
     )
     .get(req.params.id);
