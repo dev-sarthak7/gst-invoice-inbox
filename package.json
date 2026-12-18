@@ -1,0 +1,16 @@
+{
+  "name": "gst-invoice-inbox",
+  "version": "0.4.0",
+  "private": true,
+  "description": "GST purchase invoice inbox for CA firms: extract, validate, review, export.",
+  "scripts": {
+    "setup": "npm ci --prefix server && npm ci --prefix client && npm run build --prefix client && npm run setup --prefix server",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server",
+    "add-user": "npm run add-user --prefix server --",
+    "accuracy": "npm run accuracy --prefix server --"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}

@@ -13,7 +13,10 @@ const { db } = await import('../src/db.js');
 const { saveInvoice } = await import('../src/extraction/save.js');
 const { validateDocument } = await import('../src/validation/run.js');
 
-after(() => {
+let server;
+
+after(async () => {
+  if (server) await new Promise((resolve) => server.close(resolve));
   db.close();
   rmSync(storageDir, { recursive: true, force: true });
 });
@@ -59,3 +62,39 @@ export function addInvoice(clientId, overrides = {}) {
 
 export const statusOf = (documentId) =>
   db.prepare('SELECT status FROM documents WHERE id = ?').get(documentId).status;
+
+/**
+ * Starts the API on a free port and returns a function that signs a user in.
+ * The signed-in client is a fetch that sends the session cookie and returns { status, body }.
+ */
+export async function startApi() {
+  const { createApp } = await import('../src/app.js');
+  server = createApp().listen(0, '127.0.0.1');
+  await new Promise((resolve) => server.once('listening', resolve));
+  const base = `http://127.0.0.1:${server.address().port}/api`;
+
+  const call = (cookie) => async (path, options = {}) => {
+    const isJson = options.body && !(options.body instanceof FormData);
+    const response = await fetch(base + path, {
+      ...options,
+      headers: { ...(cookie ? { cookie } : {}), ...(isJson ? { 'content-type': 'application/json' } : {}) },
+      body: isJson ? JSON.stringify(options.body) : options.body,
+    });
+    const text = await response.text();
+    let body = text;
+    try {
+      body = JSON.parse(text);
+    } catch {
+      // Not JSON: a file download or an empty answer.
+    }
+    return { status: response.status, body, headers: response.headers };
+  };
+
+  const anonymous = call(null);
+  async function signIn(email, password) {
+    const response = await anonymous('/login', { method: 'POST', body: { email, password } });
+    if (response.status !== 200) throw new Error(`Sign-in failed for ${email}: ${response.status}`);
+    return call(response.headers.get('set-cookie').split(';')[0]);
+  }
+  return { anonymous, signIn };
+}

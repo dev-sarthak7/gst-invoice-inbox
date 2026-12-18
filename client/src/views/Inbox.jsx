@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { goTo } from '../App.jsx';
-import { extractDocument, getDocuments, uploadDocument } from '../api.js';
+import { getDocuments, retryFailed, uploadDocument } from '../api.js';
 import { STATUSES, STATUS_LABELS, formatDate, formatRupees } from '../format.js';
 
 export default function Inbox({ client, status }) {
@@ -15,7 +15,16 @@ export default function Inbox({ client, status }) {
     refresh();
   }, []);
 
-  // Files are read one at a time so that one bad file does not stop the rest.
+  // While documents wait to be read in the background, look again every few seconds.
+  const waiting = documents?.some((doc) => doc.status === 'uploaded') ?? false;
+  useEffect(() => {
+    if (!waiting) return undefined;
+    const timer = setInterval(refresh, 4000);
+    return () => clearInterval(timer);
+  }, [waiting]);
+
+  // Files are sent one at a time so that one bad file does not stop the rest.
+  // The server reads them in the background; this screen only has to hand them over.
   async function handleUpload(event) {
     const files = [...event.target.files];
     event.target.value = '';
@@ -24,14 +33,9 @@ export default function Inbox({ client, status }) {
     const failures = [];
     for (const [index, file] of files.entries()) {
       setProgress({ done: index, total: files.length });
-      try {
-        const uploaded = await uploadDocument(client.id, file);
-        await extractDocument(uploaded.id);
-      } catch (e) {
-        failures.push(`${file.name}: ${e.message}`);
-      }
-      await refresh();
+      await uploadDocument(client.id, file).catch((e) => failures.push(`${file.name}: ${e.message}`));
     }
+    await refresh();
     setProgress(null);
     setError(failures.join('\n'));
   }
@@ -44,7 +48,7 @@ export default function Inbox({ client, status }) {
       <div className="panel-head">
         <h2>Inbox: {client.name}</h2>
         <button className="primary" disabled={progress !== null} onClick={() => fileInput.current.click()}>
-          {progress ? `Reading invoice ${progress.done + 1} of ${progress.total}…` : 'Upload invoices'}
+          {progress ? `Uploading ${progress.done + 1} of ${progress.total}…` : 'Upload invoices'}
         </button>
         <input ref={fileInput} type="file" accept="application/pdf,image/jpeg,image/png" multiple hidden onChange={handleUpload} />
       </div>
@@ -59,6 +63,15 @@ export default function Inbox({ client, status }) {
           </a>
         ))}
       </nav>
+
+      {count('failed') > 0 && (
+        <p className="hint">
+          {count('failed') === 1 ? '1 document' : `${count('failed')} documents`} could not be read.{' '}
+          <button className="link" onClick={() => retryFailed(client.id).then(refresh).catch((e) => setError(e.message))}>
+            Read failed documents again
+          </button>
+        </p>
+      )}
 
       {!documents ? (
         <p className="empty">Loading…</p>

@@ -7,7 +7,10 @@
     "dev": "node --env-file-if-exists=.env --watch src/index.js",
     "start": "node --env-file-if-exists=.env src/index.js",
     "generate": "node scripts/generate-data.js",
-    "render": "node scripts/render-samples.js"
+    "render": "node scripts/render-samples.js",
+    "setup": "node scripts/setup.js",
+    "add-user": "node scripts/add-user.js",
+    "accuracy": "node --env-file-if-exists=.env scripts/accuracy.js"
   },
   "keywords": [],
   "author": "",

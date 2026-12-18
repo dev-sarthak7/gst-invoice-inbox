@@ -1,0 +1,590 @@
+{
+ "INV-001": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Malwa Paper House",
+   "supplierGstin": "23YWWCY6385E1ZR",
+   "buyerGstin": "27AOGCL6887Z1Z2",
+   "invoiceNumber": "MAL/26-27/1000",
+   "invoiceDate": "2026-06-19",
+   "placeOfSupply": "27",
+   "taxableValue": 2909,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 493.38,
+   "roundOff": -0.38,
+   "total": 3402,
+   "lines": [
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 12,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 504
+    },
+    {
+     "description": "LED tube light 20W",
+     "hsnCode": "9405",
+     "quantity": 13,
+     "unitPrice": 185,
+     "taxRate": 18,
+     "taxableValue": 2405
+    }
+   ]
+  }
+ },
+ "INV-002": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Narmada Electricals",
+   "supplierGstin": "23IKYCQ6472E1Z5",
+   "buyerGstin": "23QSBCF7849N1ZP",
+   "invoiceNumber": "NAR/26-27/1001",
+   "invoiceDate": "2026-08-21",
+   "placeOfSupply": "23",
+   "taxableValue": 12222,
+   "cgst": 1079.82,
+   "sgst": 1079.82,
+   "igst": 0,
+   "roundOff": 0.36,
+   "total": 14382,
+   "lines": [
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 20,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 9000
+    },
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 1,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 210
+    },
+    {
+     "description": "Cleaning liquid 5L",
+     "hsnCode": "3402",
+     "quantity": 6,
+     "unitPrice": 390,
+     "taxRate": 18,
+     "taxableValue": 2340
+    },
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 16,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 672
+    }
+   ]
+  }
+ },
+ "INV-003": {
+  "source": "ocr",
+  "ocrConfidence": 94,
+  "fields": {
+   "supplierName": "Vidarbha Steel Supply",
+   "supplierGstin": "27WJXCA1787J1ZR",
+   "buyerGstin": "29LAWCM8367U1ZE",
+   "invoiceNumber": "VID/26-27/1002",
+   "invoiceDate": "2026-08-18",
+   "placeOfSupply": "29",
+   "taxableValue": 9450,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 1701,
+   "roundOff": 0,
+   "total": 11151,
+   "lines": [
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 14,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 6300
+    },
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 15,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 3150
+    }
+   ]
+  }
+ },
+ "INV-004": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Yamuna Stationers",
+   "supplierGstin": "07GXICB2285F1Z9",
+   "buyerGstin": "27AOGCL6887Z1Z2",
+   "invoiceNumber": "YAM/26-27/1003",
+   "invoiceDate": "2026-08-21",
+   "placeOfSupply": "27",
+   "taxableValue": 5400,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 900,
+   "roundOff": 0,
+   "total": 6300,
+   "lines": [
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 7,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 1470
+    },
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 13,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 2730
+    },
+    {
+     "description": "A4 copier paper (ream)",
+     "hsnCode": "4802",
+     "quantity": 5,
+     "unitPrice": 240,
+     "taxRate": 12,
+     "taxableValue": 1200
+    }
+   ]
+  }
+ },
+ "INV-005": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Narmada Electricals",
+   "supplierGstin": "23IKYCQ6472E1Z5",
+   "buyerGstin": "23QSBCF7849N1ZP",
+   "invoiceNumber": "NAR/26-27/1004",
+   "invoiceDate": "2026-04-25",
+   "placeOfSupply": "23",
+   "taxableValue": 15300,
+   "cgst": 1377,
+   "sgst": 1377,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 18054,
+   "lines": [
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 18,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 8100
+    },
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 16,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 7200
+    }
+   ]
+  }
+ },
+ "INV-006": {
+  "source": "ocr",
+  "ocrConfidence": 94,
+  "fields": {
+   "supplierName": "Sabarmati Chemicals",
+   "supplierGstin": "24BFLCH2560R1ZR",
+   "buyerGstin": "29LAWCM8367U1ZE",
+   "invoiceNumber": "SAB/26-27/1005",
+   "invoiceDate": "2026-04-01",
+   "placeOfSupply": "29",
+   "taxableValue": 3234,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 564.48,
+   "roundOff": -0.48,
+   "total": 3798,
+   "lines": [
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 7,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 294
+    },
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 14,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 2940
+    }
+   ]
+  }
+ },
+ "INV-007": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Sabarmati Chemicals",
+   "supplierGstin": "24BFLCH2560R1ZR",
+   "buyerGstin": "27AOGCL6887Z1Z2",
+   "invoiceNumber": "SAB/26-27/1006",
+   "invoiceDate": "2026-10-02",
+   "placeOfSupply": "27",
+   "taxableValue": 5195,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 834.3,
+   "roundOff": -0.3,
+   "total": 6029,
+   "lines": [
+    {
+     "description": "A4 copier paper (ream)",
+     "hsnCode": "4802",
+     "quantity": 7,
+     "unitPrice": 240,
+     "taxRate": 12,
+     "taxableValue": 1680
+    },
+    {
+     "description": "LED tube light 20W",
+     "hsnCode": "9405",
+     "quantity": 19,
+     "unitPrice": 185,
+     "taxRate": 18,
+     "taxableValue": 3515
+    }
+   ]
+  }
+ },
+ "INV-008": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Narmada Electricals",
+   "supplierGstin": "23IKYCQ6472E1Z5",
+   "buyerGstin": "23QSBCF7849N1ZP",
+   "invoiceNumber": "NAR/26-27/1007",
+   "invoiceDate": "2026-09-06",
+   "placeOfSupply": "23",
+   "taxableValue": 1050,
+   "cgst": 63,
+   "sgst": 63,
+   "igst": 0,
+   "roundOff": 0,
+   "total": 1176,
+   "lines": [
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 11,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 462
+    },
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 14,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 588
+    }
+   ]
+  }
+ },
+ "INV-009": {
+  "source": "ocr",
+  "ocrConfidence": 88,
+  "fields": {
+   "supplierName": "Shree Ganesh Distributors",
+   "supplierGstin": "27NPMCX8010L1ZM",
+   "buyerGstin": "29LAWCM8367U1ZE",
+   "invoiceNumber": "SHR/26-27/1008",
+   "invoiceDate": "2026-08-25",
+   "placeOfSupply": "29",
+   "taxableValue": 5400,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 972,
+   "roundOff": 0,
+   "total": 6372,
+   "lines": [
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 8,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 3600
+    },
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 4,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 1800
+    }
+   ]
+  }
+ },
+ "INV-010": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Narmada Electricals",
+   "supplierGstin": "23IKYCQ6472E1Z5",
+   "buyerGstin": "27AOGCL6887Z1Z2",
+   "invoiceNumber": "NAR/26-27/1009",
+   "invoiceDate": "2026-07-01",
+   "placeOfSupply": "27",
+   "taxableValue": 3515,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 632.7,
+   "roundOff": 0.3,
+   "total": 4148,
+   "lines": [
+    {
+     "description": "LED tube light 20W",
+     "hsnCode": "9405",
+     "quantity": 19,
+     "unitPrice": 185,
+     "taxRate": 18,
+     "taxableValue": 3515
+    }
+   ]
+  }
+ },
+ "INV-011": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Shree Ganesh Distributors",
+   "supplierGstin": "27NPMCX8010L1ZM",
+   "buyerGstin": "23QSBCF7849N1ZP",
+   "invoiceNumber": "SHR/26-27/1010",
+   "invoiceDate": "2026-06-05",
+   "placeOfSupply": "23",
+   "taxableValue": 5400,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 972,
+   "roundOff": 0,
+   "total": 6372,
+   "lines": [
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 9,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 1890
+    },
+    {
+     "description": "Cleaning liquid 5L",
+     "hsnCode": "3402",
+     "quantity": 9,
+     "unitPrice": 390,
+     "taxRate": 18,
+     "taxableValue": 3510
+    }
+   ]
+  }
+ },
+ "INV-013": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Narmada Electricals",
+   "supplierGstin": "23IKYCQ6472E1Z5",
+   "buyerGstin": "27AOGCL6887Z1Z2",
+   "invoiceNumber": "NAR/26-27/1012",
+   "invoiceDate": "2026-10-13",
+   "placeOfSupply": "27",
+   "taxableValue": 13841,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 2471.22,
+   "roundOff": -0.22,
+   "total": 16312,
+   "lines": [
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 15,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 6750
+    },
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 8,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 336
+    },
+    {
+     "description": "Cleaning liquid 5L",
+     "hsnCode": "3402",
+     "quantity": 14,
+     "unitPrice": 390,
+     "taxRate": 18,
+     "taxableValue": 5460
+    },
+    {
+     "description": "LED tube light 20W",
+     "hsnCode": "9405",
+     "quantity": 7,
+     "unitPrice": 185,
+     "taxRate": 18,
+     "taxableValue": 1295
+    }
+   ]
+  }
+ },
+ "INV-014": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Vidarbha Steel Supply",
+   "supplierGstin": "27WJXCA1787J1ZR",
+   "buyerGstin": "23QSBCF7849N1ZP",
+   "invoiceNumber": "VID/26-27/1013",
+   "invoiceDate": "2026-07-25",
+   "placeOfSupply": "23",
+   "taxableValue": 4740,
+   "cgst": 0,
+   "sgst": 0,
+   "igst": 795.6,
+   "roundOff": 0.4,
+   "total": 5536,
+   "lines": [
+    {
+     "description": "A4 copier paper (ream)",
+     "hsnCode": "4802",
+     "quantity": 4,
+     "unitPrice": 240,
+     "taxRate": 12,
+     "taxableValue": 960
+    },
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 18,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 3780
+    }
+   ]
+  }
+ },
+ "INV-015": {
+  "source": "ocr",
+  "ocrConfidence": 94,
+  "fields": {
+   "supplierName": "Cauvery Tech Components",
+   "supplierGstin": "29EMRCL1088B1ZH",
+   "buyerGstin": "29LAWCM8367U1ZE",
+   "invoiceNumber": "CAU/26-27/1014",
+   "invoiceDate": "2026-05-22",
+   "placeOfSupply": "29",
+   "taxableValue": 7446,
+   "cgst": 517.86,
+   "sgst": 517.86,
+   "igst": 0,
+   "roundOff": 0.28,
+   "total": 8482,
+   "lines": [
+    {
+     "description": "Ad copier paper (ream)",
+     "hsnCode": "4802",
+     "quantity": 18,
+     "unitPrice": 240,
+     "taxRate": 12,
+     "taxableValue": 4320
+    },
+    {
+     "description": "MS angle 40mm (metre)",
+     "hsnCode": "7216",
+     "quantity": 7,
+     "unitPrice": 210,
+     "taxRate": 18,
+     "taxableValue": 1470
+    },
+    {
+     "description": "USB keyboard",
+     "hsnCode": "8471",
+     "quantity": 2,
+     "unitPrice": 450,
+     "taxRate": 18,
+     "taxableValue": 900
+    },
+    {
+     "description": "Corrugated box, large",
+     "hsnCode": "4819",
+     "quantity": 18,
+     "unitPrice": 42,
+     "taxRate": 12,
+     "taxableValue": 756
+    }
+   ]
+  }
+ },
+ "INV-016": {
+  "source": "pdf_text",
+  "ocrConfidence": null,
+  "fields": {
+   "supplierName": "Shree Ganesh Distributors",
+   "supplierGstin": "27NPMCX8010L1ZM",
+   "buyerGstin": "27AOGCL6887Z1Z2",
+   "invoiceNumber": "SHR/26-27/1015",
+   "invoiceDate": "2026-08-18",
+   "placeOfSupply": "27",
+   "taxableValue": 5760,
+   "cgst": 345.6,
+   "sgst": 345.6,
+   "igst": 0,
+   "roundOff": -0.2,
+   "total": 6451,
+   "lines": [
+    {
+     "description": "A4 copier paper (ream)",
+     "hsnCode": "4802",
+     "quantity": 19,
+     "unitPrice": 240,
+     "taxRate": 12,
+     "taxableValue": 4560
+    },
+    {
+     "description": "A4 copier paper (ream)",
+     "hsnCode": "4802",
+     "quantity": 5,
+     "unitPrice": 240,
+     "taxRate": 12,
+     "taxableValue": 1200
+    }
+   ]
+  }
+ }
+}

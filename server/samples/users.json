@@ -1,0 +1,26 @@
+{
+  "note": "Sample sign-ins for trying the product with the sample data. Change or remove them before real use.",
+  "users": [
+    {
+      "name": "Asha Kulkarni",
+      "email": "admin@example.com",
+      "password": "sample-admin-2026",
+      "role": "admin",
+      "clients": []
+    },
+    {
+      "name": "Rohan Deshmukh",
+      "email": "rohan@example.com",
+      "password": "sample-rohan-2026",
+      "role": "staff",
+      "clients": ["Orange City Traders"]
+    },
+    {
+      "name": "Meera Iyer",
+      "email": "meera@example.com",
+      "password": "sample-meera-2026",
+      "role": "staff",
+      "clients": ["Lakeview Hardware", "Deccan Office Mart"]
+    }
+  ]
+}

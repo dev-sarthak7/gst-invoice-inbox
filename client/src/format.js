@@ -20,7 +20,7 @@ export function formatMonth(month) {
 export const STATUSES = ['uploaded', 'failed', 'needs_review', 'extracted', 'approved', 'exported', 'rejected'];
 
 export const STATUS_LABELS = {
-  uploaded: 'Uploaded',
+  uploaded: 'Waiting to be read',
   failed: 'Failed',
   needs_review: 'Needs review',
   extracted: 'Passed checks',

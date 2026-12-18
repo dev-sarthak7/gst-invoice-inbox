@@ -1,24 +1,14 @@
 import { createReadStream } from 'node:fs';
 import { join } from 'node:path';
-import { Router, json } from 'express';
+import { Router } from 'express';
+import { checkAccessParams } from '../auth/access.js';
 import { getHistory } from '../audit.js';
-import { db, uploadDir } from '../db.js';
+import { uploadDir } from '../db.js';
 import { getInvoiceByDocument } from '../invoices.js';
 import { ConflictError, editSchema, saveEdit } from '../review/edit.js';
 import { changeStatus } from '../review/status.js';
 
-export const reviewRouter = Router();
-reviewRouter.use(json({ limit: '200kb' }));
-
-// Every route below works on one document; this loads it once or answers 404.
-reviewRouter.param('documentId', (req, res, next, id) => {
-  req.document = db.prepare('SELECT * FROM documents WHERE id = ?').get(id);
-  if (!req.document) return res.status(404).json({ error: 'Document not found.' });
-  next();
-});
-
-// Logins arrive with the security work; until then changes are logged without a user.
-const currentUserId = (req) => req.user?.id ?? null;
+export const reviewRouter = checkAccessParams(Router());
 
 function sendConflict(error, res, next) {
   if (error instanceof ConflictError) return res.status(409).json({ error: error.message });
@@ -54,7 +44,7 @@ reviewRouter.patch('/documents/:documentId/invoice', (req, res, next) => {
     return res.status(400).json({ error: `${issue.path.join('.')}: ${issue.message}` });
   }
   try {
-    saveEdit(req.document.id, edit.data, currentUserId(req));
+    saveEdit(req.document.id, edit.data, req.user.id);
     res.json(getInvoiceByDocument(req.document.id));
   } catch (error) {
     sendConflict(error, res, next);
@@ -64,7 +54,7 @@ reviewRouter.patch('/documents/:documentId/invoice', (req, res, next) => {
 for (const action of ['approve', 'reject', 'reopen']) {
   reviewRouter.post(`/documents/:documentId/${action}`, (req, res, next) => {
     try {
-      const status = changeStatus(req.document.id, action, currentUserId(req), {
+      const status = changeStatus(req.document.id, action, req.user.id, {
         acceptFailedChecks: req.body?.acceptFailedChecks === true,
       });
       res.json({ status });

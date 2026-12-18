@@ -75,6 +75,14 @@ export default function Review({ documentId, onClient }) {
     getStates().then(setStates).catch(() => {});
   }, []);
 
+  // A document waiting in the queue is checked again every few seconds until it has been read.
+  const isWaiting = detail?.status === 'uploaded';
+  useEffect(() => {
+    if (!isWaiting) return undefined;
+    const timer = setInterval(() => load().catch(() => {}), 4000);
+    return () => clearInterval(timer);
+  }, [isWaiting]);
+
   if (!detail) return error ? <p className="error" role="alert">{error}</p> : <p className="empty">Loading…</p>;
 
   const editable = ['extracted', 'needs_review'].includes(detail.status);
@@ -164,10 +172,16 @@ export default function Review({ documentId, onClient }) {
         <section className="panel">
           {!form ? (
             <div className="empty">
-              <p>{detail.error || 'No fields have been extracted from this document yet.'}</p>
-              <button className="primary" disabled={busy} onClick={() => run(() => extractDocument(documentId))}>
-                {busy ? 'Reading invoice…' : 'Extract fields'}
-              </button>
+              {detail.status === 'uploaded' ? (
+                <p>This document is waiting to be read. Its fields will appear here in a moment.</p>
+              ) : (
+                <>
+                  <p>{detail.error || 'No fields have been extracted from this document.'}</p>
+                  <button className="primary" disabled={busy} onClick={() => run(() => extractDocument(documentId))}>
+                    Read this document again
+                  </button>
+                </>
+              )}
             </div>
           ) : (
             <>

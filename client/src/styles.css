@@ -108,3 +108,17 @@ input.money { text-align: right; font-variant-numeric: tabular-nums; }
 .history summary { cursor: pointer; color: var(--muted); }
 .history ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
 .history li { overflow-wrap: anywhere; }
+
+/* Sign-in, signed-in user and the admin forms */
+.login { max-width: 380px; margin: 12vh auto 0; display: grid; gap: 14px; }
+.login p { margin: 0; }
+.who { display: flex; align-items: center; gap: 10px; color: var(--muted); }
+.notice { background: #eaf6ee; color: var(--good); border: 1px solid #b5dcc2; border-radius: 6px; padding: 10px 12px; }
+.inline-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 16px; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+.inline-form h3 { flex-basis: 100%; margin: 0; }
+.inline-form .field { flex: 1 1 200px; }
+.inline-form .field.wide { flex-basis: 100%; }
+fieldset.field { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+fieldset.field legend { font-size: 0.8rem; color: var(--muted); padding: 0; margin-bottom: 4px; }
+.check { display: flex; align-items: center; gap: 6px; color: var(--ink); font-size: inherit; }
+.check input { width: auto; }

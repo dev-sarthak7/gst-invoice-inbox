@@ -1,8 +1,9 @@
 import { Router } from 'express';
+import { checkAccessParams } from '../auth/access.js';
 import { db } from '../db.js';
 import { getInvoiceByDocument } from '../invoices.js';
 
-export const inboxRouter = Router();
+export const inboxRouter = checkAccessParams(Router());
 
 inboxRouter.get('/clients/:clientId/documents', (req, res) => {
   const rows = db
@@ -14,20 +15,22 @@ inboxRouter.get('/clients/:clientId/documents', (req, res) => {
        FROM documents d LEFT JOIN invoices i ON i.document_id = d.id
        WHERE d.client_id = ? ORDER BY d.id DESC`,
     )
-    .all(req.params.clientId);
+    .all(req.client.id);
   res.json(rows);
 });
 
-inboxRouter.get('/documents/:id', (req, res) => {
-  const document = db
-    .prepare(
-      `SELECT id, client_id AS clientId, original_name AS name, status, error_message AS error,
-              mime_type AS mimeType, text_source AS textSource, ocr_confidence AS ocrConfidence
-       FROM documents WHERE id = ?`,
-    )
-    .get(req.params.id);
-  if (!document) return res.status(404).json({ error: 'Document not found.' });
-
-  const extracted = getInvoiceByDocument(document.id) ?? { invoice: null, lines: [], checks: [] };
-  res.json({ ...document, ...extracted });
+inboxRouter.get('/documents/:documentId', (req, res) => {
+  const { id, client_id: clientId, original_name: name, status, error_message: error } = req.document;
+  const extracted = getInvoiceByDocument(id) ?? { invoice: null, lines: [], checks: [] };
+  res.json({
+    id,
+    clientId,
+    name,
+    status,
+    error,
+    mimeType: req.document.mime_type,
+    textSource: req.document.text_source,
+    ocrConfidence: req.document.ocr_confidence,
+    ...extracted,
+  });
 });

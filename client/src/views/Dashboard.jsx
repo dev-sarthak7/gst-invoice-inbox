@@ -3,21 +3,29 @@ import { getDashboard } from '../api.js';
 import { STATUSES, STATUS_LABELS } from '../format.js';
 
 export default function Dashboard({ onOpen }) {
-  const [clients, setClients] = useState(null);
+  const [dashboard, setDashboard] = useState(null);
   const [error, setError] = useState('');
 
   useEffect(() => {
-    getDashboard().then(setClients).catch((e) => setError(e.message));
+    getDashboard().then(setDashboard).catch((e) => setError(e.message));
   }, []);
 
   if (error) return <p className="error" role="alert">{error}</p>;
-  if (!clients) return <p className="empty">Loading…</p>;
+  if (!dashboard) return <p className="empty">Loading…</p>;
+  const { clients, extractionProblem, quotaUsedUp } = dashboard;
 
   const total = (status) => clients.reduce((sum, client) => sum + (client.counts[status] ?? 0), 0);
   const rowTotal = (client) => STATUSES.reduce((sum, status) => sum + (client.counts[status] ?? 0), 0);
 
   return (
     <section className="panel">
+      {extractionProblem && <p className="error" role="alert">{extractionProblem}</p>}
+      {quotaUsedUp && (
+        <p className="error" role="alert">
+          The AI key has used up its request limit. Waiting documents are read automatically when the limit
+          resets; a key with a higher limit in server/.env avoids the wait.
+        </p>
+      )}
       <h2>Processing status</h2>
       <p className="hint">Documents per client in each stage. Select a number to open those documents.</p>
       <div className="table-scroll">

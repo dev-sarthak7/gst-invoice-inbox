@@ -64,6 +64,13 @@ const MIGRATIONS = [
      changed_at TEXT NOT NULL DEFAULT (datetime('now'))
    );
    CREATE INDEX audit_log_by_document ON audit_log (document_id);`,
+
+  // Logins. Only a hash of each session token is stored, so a copy of the database cannot be used to sign in.
+  `CREATE TABLE sessions (
+     token_hash TEXT PRIMARY KEY,
+     user_id INTEGER NOT NULL REFERENCES users(id),
+     expires_at TEXT NOT NULL
+   );`,
 ];
 
 // Rebuilding a table that others refer to only works while foreign keys are switched off,

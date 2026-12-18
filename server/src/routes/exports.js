@@ -1,4 +1,5 @@
 import { Router } from 'express';
+import { checkAccessParams } from '../auth/access.js';
 import { db } from '../db.js';
 import { invoicesCsv, registerCsv, sumInvoices } from '../export/csv.js';
 import {
@@ -10,24 +11,7 @@ import {
 } from '../export/data.js';
 import { tallyXml } from '../export/tally.js';
 
-export const exportsRouter = Router();
-
-exportsRouter.param('clientId', (req, res, next, id) => {
-  req.client = db.prepare('SELECT id, name, gstin FROM clients WHERE id = ?').get(id);
-  if (!req.client) return res.status(404).json({ error: 'Client not found.' });
-  next();
-});
-
-exportsRouter.param('exportId', (req, res, next, id) => {
-  req.export = db
-    .prepare(
-      `SELECT e.id, e.created_at AS createdAt, c.name AS clientName
-       FROM exports e JOIN clients c ON c.id = e.client_id WHERE e.id = ?`,
-    )
-    .get(id);
-  if (!req.export) return res.status(404).json({ error: 'Export not found.' });
-  next();
-});
+export const exportsRouter = checkAccessParams(Router());
 
 function sendFile(res, contentType, filename, body) {
   res.set({
@@ -48,7 +32,7 @@ exportsRouter.get('/clients/:clientId/exports', (req, res) => {
 });
 
 exportsRouter.post('/clients/:clientId/exports', (req, res) => {
-  const exportId = createExport(req.client.id, req.user?.id ?? null);
+  const exportId = createExport(req.client.id, req.user.id);
   if (!exportId) return res.status(409).json({ error: 'No approved invoices are waiting to be exported.' });
   res.status(201).json({ id: exportId });
 });

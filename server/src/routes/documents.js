@@ -1,64 +1,48 @@
-import { createHash, randomUUID } from 'node:crypto';
-import { writeFile } from 'node:fs/promises';
-import { join } from 'node:path';
 import { Router } from 'express';
 import multer from 'multer';
-import sharp from 'sharp';
-import { db, uploadDir } from '../db.js';
-import { openPdf } from '../extraction/documentText.js';
+import { checkAccessParams } from '../auth/access.js';
+import { db } from '../db.js';
+import { MAX_FILE_BYTES, UploadError, ingestFile } from '../extraction/ingest.js';
+import { wakeQueue } from '../extraction/queue.js';
 
-const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 10 * 1024 * 1024 } });
+const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_FILE_BYTES, files: 1 } });
 
-// The file's first bytes decide its type; the name and the browser's MIME type can be wrong or faked.
-const FILE_TYPES = [
-  { mimeType: 'application/pdf', extension: 'pdf', signature: Buffer.from('%PDF-') },
-  { mimeType: 'image/jpeg', extension: 'jpg', signature: Buffer.from([0xff, 0xd8, 0xff]) },
-  { mimeType: 'image/png', extension: 'png', signature: Buffer.from([0x89, 0x50, 0x4e, 0x47]) },
-];
+export const documentsRouter = checkAccessParams(Router());
 
-const detectType = (buffer) =>
-  FILE_TYPES.find(({ signature }) => buffer.subarray(0, signature.length).equals(signature));
-
-export const documentsRouter = Router();
-
-documentsRouter.post('/clients/:clientId/documents', upload.single('file'), async (req, res) => {
-  const client = db.prepare('SELECT id FROM clients WHERE id = ?').get(req.params.clientId);
-  if (!client) return res.status(404).json({ error: 'Client not found.' });
+// Adds one file to the client's inbox. Reading it happens in the background.
+documentsRouter.post('/clients/:clientId/documents', upload.single('file'), async (req, res, next) => {
   if (!req.file) return res.status(400).json({ error: 'Choose a file to upload.' });
-
-  const { buffer, originalname } = req.file;
-  const type = detectType(buffer);
-  if (!type) return res.status(415).json({ error: 'Only PDF, JPEG and PNG files are supported.' });
-
   try {
-    if (type.mimeType === 'application/pdf') await openPdf(buffer);
-    else await sharp(buffer).metadata();
+    const document = await ingestFile({
+      clientId: req.client.id,
+      name: req.file.originalname,
+      buffer: req.file.buffer,
+      userId: req.user.id,
+    });
+    wakeQueue();
+    res.status(201).json(document);
   } catch (error) {
-    console.error(`Rejected unreadable upload "${originalname}": ${error.message}`);
-    const message =
-      type.mimeType === 'application/pdf'
-        ? 'This PDF is damaged or password protected.'
-        : 'This image is damaged and cannot be opened.';
-    return res.status(422).json({ error: message });
+    if (error instanceof UploadError) return res.status(error.status).json({ error: error.message });
+    next(error);
   }
+});
 
-  const sha256 = createHash('sha256').update(buffer).digest('hex');
-  const existing = db
-    .prepare('SELECT original_name AS name FROM documents WHERE client_id = ? AND sha256 = ?')
-    .get(client.id, sha256);
-  if (existing) {
-    return res.status(409).json({ error: `This file is already in the client's inbox as ${existing.name}.` });
+// Puts a document that could not be read back in the queue.
+documentsRouter.post('/documents/:documentId/extract', (req, res) => {
+  // Once fields exist a reviewer may have corrected them, and reading again would discard that.
+  if (!['uploaded', 'failed'].includes(req.document.status)) {
+    return res.status(409).json({ error: 'The fields of this document have already been extracted.' });
   }
+  db.prepare("UPDATE documents SET status = 'uploaded', error_message = NULL WHERE id = ?").run(req.document.id);
+  wakeQueue();
+  res.status(202).json({ id: req.document.id, status: 'uploaded' });
+});
 
-  const storedName = `${randomUUID()}.${type.extension}`;
-  await writeFile(join(uploadDir, storedName), buffer);
-
-  const { lastInsertRowid } = db
-    .prepare(
-      `INSERT INTO documents (client_id, original_name, stored_path, mime_type, sha256)
-       VALUES (?, ?, ?, ?, ?)`,
-    )
-    .run(client.id, originalname, storedName, type.mimeType, sha256);
-
-  res.status(201).json({ id: Number(lastInsertRowid), name: originalname, status: 'uploaded' });
+// Puts every document of the client that could not be read back in the queue, for use after an outage.
+documentsRouter.post('/clients/:clientId/documents/retry-failed', (req, res) => {
+  const { changes } = db
+    .prepare("UPDATE documents SET status = 'uploaded', error_message = NULL WHERE client_id = ? AND status = 'failed'")
+    .run(req.client.id);
+  wakeQueue();
+  res.status(202).json({ queued: changes });
 });
