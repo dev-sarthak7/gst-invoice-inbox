@@ -71,7 +71,7 @@ table.grid { width: 100%; border-collapse: collapse; }
 
 /* Review screen: document on the left, fields on the right */
 .review-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 12px; }
-.review-head .next { margin-left: auto; }
+.review-head .next { margin-left: auto; display: flex; align-items: baseline; gap: 14px; }
 .review-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
 @media (max-width: 1000px) { .review-body { grid-template-columns: 1fr; } }
 .document { position: sticky; top: 12px; padding: 0; overflow: auto; height: calc(100vh - 24px); background: #6b7078; }
@@ -95,6 +95,7 @@ input.money { text-align: right; font-variant-numeric: tabular-nums; }
 
 .lines td { padding: 4px; border-bottom: 0; vertical-align: middle; }
 .lines input { width: 100%; padding: 7px 6px; }
+.lines.invalid input { border-color: #d99a00; background: #fffaf0; }
 .lines td.description { width: 34%; min-width: 150px; }
 .lines td.hsnCode, .lines td.quantity, .lines td.taxRate { width: 10%; min-width: 58px; }
 .lines td.unitPricePaise, .lines td.taxablePaise { width: 16%; min-width: 92px; }

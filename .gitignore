@@ -3,4 +3,5 @@ node_modules/
 storage/
 *.db
 dist/
+release/
 .DS_Store

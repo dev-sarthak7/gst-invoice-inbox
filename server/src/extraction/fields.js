@@ -21,7 +21,7 @@ export function configurationProblem() {
     return `EXTRACTION_PROVIDER is "${PROVIDER}". Set it to gemini or ollama in server/.env and restart the server.`;
   }
   if (PROVIDER === 'gemini' && !process.env.GEMINI_API_KEY) {
-    return 'The AI key is not set, so new documents cannot be read. Add GEMINI_API_KEY to server/.env and restart the server.';
+    return 'New documents cannot be read yet. In server/.env, add GEMINI_API_KEY or set EXTRACTION_PROVIDER=ollama, then restart the server.';
   }
   return null;
 }

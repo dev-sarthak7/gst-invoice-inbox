@@ -75,6 +75,15 @@ export default function Review({ documentId, onClient }) {
     getStates().then(setStates).catch(() => {});
   }, []);
 
+  // The browser asks before closing or reloading the tab while corrections are unsaved.
+  const hasUnsavedChanges = JSON.stringify(form) !== JSON.stringify(saved);
+  useEffect(() => {
+    if (!hasUnsavedChanges) return undefined;
+    const warn = (event) => event.preventDefault();
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [hasUnsavedChanges]);
+
   // A document waiting in the queue is checked again every few seconds until it has been read.
   const isWaiting = detail?.status === 'uploaded';
   useEffect(() => {
@@ -86,10 +95,18 @@ export default function Review({ documentId, onClient }) {
   if (!detail) return error ? <p className="error" role="alert">{error}</p> : <p className="empty">Loading…</p>;
 
   const editable = ['extracted', 'needs_review'].includes(detail.status);
-  const dirty = JSON.stringify(form) !== JSON.stringify(saved);
+  const dirty = hasUnsavedChanges;
   const next = queue.find((id) => id !== documentId) ?? null;
   const checksFor = (field) => detail.checks.filter((check) => check.field === field);
-  const generalChecks = detail.checks.filter((check) => !(check.field in FIELD_LABELS));
+  const lineChecks = checksFor('lines');
+  // Checks about the document as a whole, such as a scan that was hard to read.
+  const generalChecks = detail.checks.filter((check) => check.field !== 'lines' && !(check.field in FIELD_LABELS));
+  const position = queue.indexOf(documentId);
+
+  // Leaving the screen would silently drop typed corrections, so ask first.
+  function confirmLeave(event) {
+    if (dirty && !window.confirm('You have changes that are not saved. Leave without saving?')) event.preventDefault();
+  }
 
   // Runs an action, then reloads so the screen shows exactly what was stored.
   async function run(action, { thenNext = false } = {}) {
@@ -150,11 +167,14 @@ export default function Review({ documentId, onClient }) {
   return (
     <div className="review">
       <div className="review-head">
-        <a href={`#/inbox`}>← Inbox</a>
+        <a href="#/inbox" onClick={confirmLeave}>← Inbox</a>
         <h2>{detail.invoice?.invoiceNumber || detail.name}</h2>
         <span className={`status ${detail.status}`}>{STATUS_LABELS[detail.status]}</span>
         <span className="sub">{detail.name}</span>
-        {next && <a className="next" href={`#/review/${next}`}>Next to review →</a>}
+        <span className="next">
+          {position >= 0 && <span className="sub">{position + 1} of {queue.length} to review</span>}
+          {next && <a href={`#/review/${next}`} onClick={confirmLeave}>Next to review →</a>}
+        </span>
       </div>
 
       {error && <p className="error" role="alert">{error}</p>}
@@ -222,7 +242,7 @@ export default function Review({ documentId, onClient }) {
 
               <h3>Line items</h3>
               <div className="table-scroll">
-                <table className="grid lines">
+                <table className={`grid lines ${lineChecks.length > 0 ? 'invalid' : ''}`}>
                   <thead>
                     <tr>
                       <th>Description</th><th>HSN</th><th>Qty</th><th>Rate (₹)</th><th>GST %</th><th>Amount (₹)</th>
@@ -252,6 +272,9 @@ export default function Review({ documentId, onClient }) {
                   </tbody>
                 </table>
               </div>
+              {lineChecks.map((check) => (
+                <p className="field-error" key={check.message}>{check.message}</p>
+              ))}
               {form.lines.length === 0 && <p className="hint">No line items were found on this document.</p>}
               {editable && <button className="link" onClick={addLine}>Add a line</button>}
 
